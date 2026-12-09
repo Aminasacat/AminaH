@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: white;
+            line-height: 1.7;
+        }
+
+        nav {
+            padding: 22px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111827;
+        }
+
+        nav h2 { color: #38bdf8; }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        header {
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #38bdf8;
+        }
+
+        header p {
+            margin: 15px auto;
+            max-width: 600px;
+        }
+
+        section { padding: 45px 8%; }
+
+        h2 { color: #38bdf8; margin-bottom: 20px; }
+
+        .card {
+            background: #1e293b;
+            padding: 22px;
+            border-radius: 12px;
+            margin: 12px 0;
+        }
+
+        a.button {
+            display: inline-block;
+            background: #0284c7;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 7px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #111827;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>My Portfolio</h2>
+    <div>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<header>
+    <h1>Hello, I'm Amina</h1>
+    <p>ICT Student | Aspiring Software Developer |
+       Technology Enthusiast</p>
+    <a class="button" href="#projects">View My Projects</a>
+</header>
+
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        I am an ICT student passionate about technology,
+        software development and solving real-world problems
+        through digital solutions.
+    </div>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="card">
+        HTML | CSS | JavaScript | Python | Django |
+        PHP | MySQL | GitHub
+    </div>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <div class="card">
+        <h3>BiyoRaad</h3>
+        <p>Smart Water Management System.</p>
+        <a href="https://github.com/Aminasacat/BiyoRaad">
+            View Project on GitHub
+        </a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>GitHub:
+        <a href="https://github.com/Aminasacat">
+            My GitHub Profile
+        </a>
+    </p>
+    <p>LinkedIn: Add your LinkedIn profile link here.</p>
+</section>
+
+<footer>
+    © 2026 Amina | Personal Portfolio
+</footer>
+
+</body>
+</html>
