@@ -3,233 +3,204 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Amina Sacad Daud — ICT student and aspiring software developer interested in networking and cybersecurity.">
-  <meta name="theme-color" content="#081426">
-  <title>Amina Sacad Daud | ICT Portfolio</title>
+  <meta name="description" content="Amina Sacad Daud — ICT student, aspiring software developer, and technology enthusiast.">
+  <meta name="theme-color" content="#07111f">
+  <title>Amina Sacad Daud — Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
   <link href="style.css" rel="stylesheet">
 </head>
-<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-smooth-scroll="true" tabindex="0">
-  <div class="scroll-progress" id="scrollProgress"></div>
-  <nav id="mainNav" class="navbar navbar-expand-lg navbar-dark fixed-top">
+<body data-bs-spy="scroll" data-bs-target="#siteNav" data-bs-smooth-scroll="true" tabindex="0">
+  <div class="reading-line" id="readingLine"></div>
+
+  <nav id="siteNav" class="navbar navbar-expand-lg fixed-top">
     <div class="container">
-      <a class="navbar-brand fw-bold" href="#home"><span class="brand-mark">A</span> Amina<span class="brand-dot">.</span></a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-      <div class="collapse navbar-collapse" id="navLinks">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+      <a class="navbar-brand" href="#home"><span class="brand-symbol">A</span><span>AMINA<span class="brand-period">.</span></span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
           <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
           <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
           <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#certifications">Learning</a></li>
-          <li class="nav-item ms-lg-2"><a class="btn btn-sm btn-outline-info rounded-pill px-3" href="#contact">Contact me <i class="bi bi-arrow-up-right"></i></a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-3 mt-lg-0"><a class="nav-cta" href="mailto:aminasacad777@gmail.com">Let's talk <i class="bi bi-arrow-up-right"></i></a></li>
         </ul>
       </div>
     </div>
   </nav>
 
   <main>
-    <section id="home" class="hero-section section-pad">
-      <div class="hero-glow glow-one"></div><div class="hero-glow glow-two"></div>
-      <div class="container position-relative">
+    <section id="home" class="hero">
+      <div class="hero-grid"></div>
+      <div class="container hero-container">
         <div class="row align-items-center gy-5">
-          <div class="col-lg-7 order-2 order-lg-1 reveal">
-            <div class="eyebrow"><span class="pulse-dot"></span> OPEN TO LEARNING & OPPORTUNITIES</div>
-            <p class="intro-line mt-4 mb-2">Hello, I'm</p>
-            <h1 class="display-name">Amina Sacad<br><span>Daud.</span></h1>
-            <h2 class="hero-role mt-3">ICT Student <span class="text-info">&</span> Aspiring Software Developer</h2>
-            <p class="hero-copy mt-4">I am an ICT student passionate about technology, software development, networking and cybersecurity. I enjoy learning how digital solutions are designed and built, and I am committed to growing my skills through practical projects and continuous learning.</p>
-            <div class="d-flex flex-wrap gap-3 mt-4">
-              <a class="btn btn-info btn-lg rounded-pill px-4" href="#projects">Explore my work <i class="bi bi-arrow-down-right ms-1"></i></a>
-              <a class="btn btn-outline-light btn-lg rounded-pill px-4" href="#contact">Let's connect</a>
+          <div class="col-lg-7 hero-copy reveal">
+            <div class="availability"><span></span> ICT STUDENT · FUTURE TECHNOLOGIST</div>
+            <p class="hero-greeting">Hello, I'm Amina</p>
+            <h1>Curious mind.<br><span>Building with</span><br><em>technology.</em></h1>
+            <p class="hero-description">I’m an ICT student and aspiring software developer with a growing interest in networking and cybersecurity. I enjoy learning, creating practical digital solutions, and turning new ideas into real projects.</p>
+            <div class="hero-actions">
+              <a href="#projects" class="btn-primary-custom">Explore my work <i class="bi bi-arrow-up-right"></i></a>
+              <a href="#about" class="btn-text">More about me <i class="bi bi-arrow-down"></i></a>
             </div>
-            <div class="social-row mt-4">
+            <div class="hero-socials">
               <a href="https://github.com/Aminasacat" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
               <a href="https://www.linkedin.com/in/anuush-sacat-4637b2331/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
               <a href="mailto:aminasacad777@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+              <span class="social-caption">Connect with me</span>
             </div>
           </div>
-          <div class="col-lg-5 order-1 order-lg-2 reveal">
-            <div class="portrait-wrap">
-              <div class="portrait-ring"></div>
-              <img class="portrait" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Professional portrait placeholder — replace with Amina's own photo">
-              <div class="floating-card float-code"><i class="bi bi-code-slash"></i><span>Build · Learn · Improve</span></div>
-              <div class="floating-card float-focus"><i class="bi bi-shield-lock"></i><span>Networking & Security</span></div>
+          <div class="col-lg-5 reveal">
+            <div class="hero-visual">
+              <div class="portrait-backdrop"></div>
+              <div class="portrait-frame">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=90" alt="Portrait placeholder — replace with Amina's own professional photo">
+                <div class="portrait-shade"></div>
+                <div class="portrait-name"><small>PORTFOLIO / 2026</small><strong>Amina Sacad Daud</strong></div>
+              </div>
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="floating-chip chip-top"><i class="bi bi-code-slash"></i> Software Development</div>
+              <div class="floating-chip chip-bottom"><i class="bi bi-shield-lock"></i> Networking & Security</div>
+              <div class="visual-index">01 <span>— 06</span></div>
             </div>
-            <p class="photo-note text-center mt-3">Placeholder portrait — replace with your own professional photo.</p>
+            <p class="photo-caption">Portrait image is a temporary placeholder.</p>
           </div>
         </div>
-        <div class="hero-bottom mt-5 pt-4">
-          <span><i class="bi bi-geo-alt me-2 text-info"></i>Somaliland</span>
-          <span><i class="bi bi-mortarboard me-2 text-info"></i>Frantz Fanon University</span>
-          <span><i class="bi bi-laptop me-2 text-info"></i>Software Development</span>
+        <div class="hero-meta">
+          <div><span class="meta-label">BASED IN</span><strong>Somaliland</strong></div>
+          <div><span class="meta-label">EDUCATION</span><strong>Frantz Fanon University</strong></div>
+          <div><span class="meta-label">FOCUS</span><strong>Software · Networks · Security</strong></div>
+          <a href="#about" class="scroll-cue">SCROLL TO EXPLORE <i class="bi bi-arrow-down"></i></a>
         </div>
       </div>
     </section>
 
-    <section id="about" class="section-pad">
+    <section id="about" class="section section-light">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">GET TO KNOW ME</span><h2>About <span>Me</span></h2><p>A curious learner with a clear direction and a passion for technology.</p></div>
-        <div class="row g-4 align-items-stretch">
+        <div class="section-top reveal"><span class="eyebrow">01 / A LITTLE ABOUT ME</span><span class="section-line"></span></div>
+        <div class="row gy-4">
+          <div class="col-lg-5 reveal"><h2 class="section-title dark-title">Learning today.<br><span>Creating tomorrow.</span></h2></div>
           <div class="col-lg-7 reveal">
-            <div class="surface-card h-100">
-              <h3 class="h4 mb-3">My journey in technology</h3>
-              <p>I am Amina Sacad Daud, an ICT student at Frantz Fanon University. I am working towards building a strong foundation in information and communication technology, with particular interest in software development, computer networking and cybersecurity.</p>
-              <p>I believe progress comes from curiosity, consistency and practice. Through academic work and personal projects, I am developing my ability to understand problems, explore technical solutions and turn ideas into useful digital systems.</p>
-              <p class="mb-0">My long-term goal is to become a capable software developer while continuing to deepen my knowledge of networks and information security.</p>
-            </div>
-          </div>
-          <div class="col-lg-5 reveal">
-            <div class="about-photo h-100">
-              <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=85" alt="Technology workspace">
-              <div class="about-photo-caption"><span class="caption-icon"><i class="bi bi-lightbulb"></i></span><div><strong>Always learning</strong><small>Turning knowledge into practical skills.</small></div></div>
-            </div>
-          </div>
-        </div>
-        <div class="row g-3 mt-3">
-          <div class="col-md-4 reveal"><div class="mini-stat"><i class="bi bi-code-square"></i><strong>Development</strong><span>Building a foundation in web and application development.</span></div></div>
-          <div class="col-md-4 reveal"><div class="mini-stat"><i class="bi bi-diagram-3"></i><strong>Networking</strong><span>Exploring how systems and networks communicate.</span></div></div>
-          <div class="col-md-4 reveal"><div class="mini-stat"><i class="bi bi-shield-check"></i><strong>Cybersecurity</strong><span>Learning the principles of protecting digital systems.</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="education" class="section-pad section-alt">
-      <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">MY ACADEMIC BACKGROUND</span><h2>Education & <span>Growth</span></h2><p>Building the knowledge and practical foundation for a career in ICT.</p></div>
-        <div class="timeline reveal">
-          <div class="timeline-item">
-            <div class="timeline-icon"><i class="bi bi-mortarboard"></i></div>
-            <div class="surface-card">
-              <span class="timeline-label">UNIVERSITY EDUCATION</span>
-              <h3 class="h4 mt-2">Frantz Fanon University</h3>
-              <p class="text-info mb-2">Faculty of Computing & Information Technology</p>
-              <p class="mb-1">Department of Information and Communication Technology (ICT)</p>
-              <small class="muted">Currently pursuing university studies</small>
-            </div>
-          </div>
-          <div class="timeline-item">
-            <div class="timeline-icon"><i class="bi bi-journal-code"></i></div>
-            <div class="surface-card">
-              <span class="timeline-label">CONTINUOUS DEVELOPMENT</span>
-              <h3 class="h4 mt-2">Independent Learning & Practical Projects</h3>
-              <p class="mb-0">Continuously developing skills in web technologies, programming, databases, networking and cybersecurity through coursework, guided learning and project practice.</p>
+            <p class="about-lead">I’m Amina Sacad Daud, an Information and Communication Technology student at Frantz Fanon University.</p>
+            <p class="body-copy">I’m passionate about understanding how technology works and how it can solve everyday problems. My interests include software development, computer networking and cybersecurity. I’m building my knowledge step by step through university studies, independent learning and hands-on projects.</p>
+            <p class="body-copy">My ambition is to grow into a skilled technology professional, contribute to meaningful digital solutions, and keep challenging myself to learn more.</p>
+            <div class="about-values">
+              <div><span>01</span><strong>Curiosity</strong><small>Always asking and exploring.</small></div>
+              <div><span>02</span><strong>Consistency</strong><small>Learning through steady practice.</small></div>
+              <div><span>03</span><strong>Purpose</strong><small>Building skills that make a difference.</small></div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="skills" class="section-pad">
+    <section id="education" class="section section-deep">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">WHAT I'M LEARNING</span><h2>Technical <span>Skills</span></h2><p>Technologies and areas I have studied or am developing through practice.</p></div>
+        <div class="section-top reveal"><span class="eyebrow">02 / EDUCATION</span><span class="section-line"></span></div>
+        <div class="row gy-4 align-items-start">
+          <div class="col-lg-5 reveal"><h2 class="section-title">The foundation<br>of my <span>journey.</span></h2><p class="section-intro">My academic experience is helping me develop the technical knowledge and problem-solving mindset needed in the ICT field.</p></div>
+          <div class="col-lg-7 reveal">
+            <div class="education-card">
+              <div class="edu-icon"><i class="bi bi-mortarboard"></i></div>
+              <div class="edu-content">
+                <span class="card-overline">UNIVERSITY STUDIES</span>
+                <h3>Frantz Fanon University</h3>
+                <p class="edu-faculty">Faculty of Computing & Information Technology</p>
+                <p>Department of Information and Communication Technology (ICT)</p>
+                <div class="edu-footer"><span><i class="bi bi-book-half"></i> Undergraduate studies</span><span><i class="bi bi-geo-alt"></i> Somaliland</span></div>
+              </div>
+            </div>
+            <div class="learning-strip"><i class="bi bi-stars"></i><div><strong>Beyond the classroom</strong><span>Independent practice in web development, databases, networking and cybersecurity.</span></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-light">
+      <div class="container">
+        <div class="section-top reveal"><span class="eyebrow">03 / MY TOOLKIT</span><span class="section-line"></span></div>
+        <div class="row gy-4 align-items-end mb-5">
+          <div class="col-lg-7 reveal"><h2 class="section-title dark-title">Skills I’m <span>developing.</span></h2></div>
+          <div class="col-lg-5 reveal"><p class="body-copy mb-0">A growing toolkit across web technologies, programming, data and core IT disciplines. I continue to strengthen these skills through practical work.</p></div>
+        </div>
         <div class="row g-3">
-          <div class="col-md-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-window"></i></div><h3>Web Development</h3><div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-terminal"></i></div><h3>Programming</h3><div class="skill-tags"><span>Python</span><span>PHP</span><span>Django</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-database"></i></div><h3>Data & Tools</h3><div class="skill-tags"><span>MySQL</span><span>Git</span><span>GitHub</span></div></div></div>
-          <div class="col-md-6 col-lg-3 reveal"><div class="skill-card"><div class="skill-icon"><i class="bi bi-router"></i></div><h3>IT Specialisms</h3><div class="skill-tags"><span>Networking</span><span>Cybersecurity</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="tool-card"><div class="tool-number">01</div><div class="tool-icon"><i class="bi bi-window-stack"></i></div><h3>Web Development</h3><p>Creating structured and responsive web experiences.</p><div class="tool-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="tool-card"><div class="tool-number">02</div><div class="tool-icon"><i class="bi bi-braces"></i></div><h3>Programming</h3><p>Learning to build application logic and web systems.</p><div class="tool-tags"><span>Python</span><span>PHP</span><span>Django</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="tool-card"><div class="tool-number">03</div><div class="tool-icon"><i class="bi bi-database"></i></div><h3>Data & Tools</h3><p>Working with data storage and development workflows.</p><div class="tool-tags"><span>MySQL</span><span>Git</span><span>GitHub</span></div></div></div>
+          <div class="col-md-6 col-xl-3 reveal"><div class="tool-card"><div class="tool-number">04</div><div class="tool-icon"><i class="bi bi-shield-lock"></i></div><h3>IT Interests</h3><p>Exploring infrastructure, connectivity and digital safety.</p><div class="tool-tags"><span>Networking</span><span>Cybersecurity</span></div></div></div>
         </div>
-        <div class="note-panel mt-4 reveal"><i class="bi bi-info-circle"></i><span>Skill levels are not displayed as percentages because they should reflect verified, practical ability. Add proficiency levels as you gain more experience.</span></div>
+        <p class="skills-note"><i class="bi bi-info-circle"></i> These are areas I have studied or am developing. I avoid assigning skill percentages until I can confidently demonstrate each level.</p>
       </div>
     </section>
 
-    <section id="projects" class="section-pad section-alt">
+    <section id="projects" class="section section-projects">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">SELECTED WORK</span><h2>Featured <span>Projects</span></h2><p>Academic and personal project work that reflects my interest in solving practical problems with technology.</p></div>
-        <div id="projectCarousel" class="carousel slide project-carousel reveal" data-bs-ride="carousel">
-          <div class="carousel-indicators">
-            <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Project 1"></button>
-            <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="1" aria-label="Project 2"></button>
-            <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="2" aria-label="Project 3"></button>
-            <button type="button" data-bs-target="#projectCarousel" data-bs-slide-to="3" aria-label="Project 4"></button>
-          </div>
+        <div class="section-top reveal"><span class="eyebrow">04 / SELECTED WORK</span><span class="section-line"></span></div>
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-5 reveal">
+          <div><h2 class="section-title">Ideas into <span>projects.</span></h2><p class="section-intro mb-0">A selection of academic and practice projects.</p></div>
+          <div class="carousel-arrows"><button type="button" data-bs-target="#workCarousel" data-bs-slide="prev" aria-label="Previous project"><i class="bi bi-arrow-left"></i></button><button type="button" data-bs-target="#workCarousel" data-bs-slide="next" aria-label="Next project"><i class="bi bi-arrow-right"></i></button></div>
+        </div>
+        <div id="workCarousel" class="carousel slide reveal" data-bs-ride="carousel" data-bs-interval="6500">
           <div class="carousel-inner">
-            <div class="carousel-item active">
-              <div class="project-slide row g-0 align-items-stretch">
-                <div class="col-lg-5"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1000&q=85" alt="Water infrastructure"></div>
-                <div class="col-lg-7"><div class="project-content"><span class="project-type">SMART WATER MANAGEMENT</span><h3>BiyoRaad</h3><p>A Smart Water Management System concept focused on supporting more organized water-resource monitoring and management through digital technology.</p><div class="skill-tags"><span>Web Technologies</span><span>Digital Solutions</span></div><a class="text-link mt-4 d-inline-block" href="https://github.com/Aminasacat/BiyoRaad" target="_blank" rel="noopener">View on GitHub <i class="bi bi-arrow-up-right"></i></a></div></div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="project-slide row g-0 align-items-stretch">
-                <div class="col-lg-5"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Car on a road"></div>
-                <div class="col-lg-7"><div class="project-content"><span class="project-type">WEB APPLICATION CONCEPT</span><h3>Car Rental System</h3><p>A project exploring the design of a digital car-rental service, with a focus on presenting vehicles and organizing the rental process.</p><div class="skill-tags"><span>System Design</span><span>Web Development</span></div><span class="project-status mt-4 d-inline-block">Academic / Practice Project</span></div></div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="project-slide row g-0 align-items-stretch">
-                <div class="col-lg-5"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1000&q=85" alt="Hotel interior"></div>
-                <div class="col-lg-7"><div class="project-content"><span class="project-type">SYSTEM ANALYSIS & DESIGN</span><h3>Hotel Management System</h3><p>A hotel-management system design project exploring how digital tools can support hotel operations and organize information and services.</p><div class="skill-tags"><span>System Analysis</span><span>UI Design</span></div><span class="project-status mt-4 d-inline-block">Academic / Design Project</span></div></div>
-              </div>
-            </div>
-            <div class="carousel-item">
-              <div class="project-slide row g-0 align-items-stretch">
-                <div class="col-lg-5"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1000&q=85" alt="Healthcare professional reviewing medicine"></div>
-                <div class="col-lg-7"><div class="project-content"><span class="project-type">HEALTH INFORMATION CONCEPT</span><h3>Daawo Hubin</h3><p>A medicine-information project concept intended to help users access and check useful information about medicines.</p><div class="skill-tags"><span>Digital Health Concept</span><span>Information Systems</span></div><span class="project-status mt-4 d-inline-block">Project Concept</span></div></div>
-              </div>
-            </div>
+            <div class="carousel-item active"><article class="work-card"><div class="work-image"><img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1200&q=85" alt="Water infrastructure"><span>01 / WEB SYSTEM</span></div><div class="work-info"><div class="work-type">SMART WATER MANAGEMENT</div><h3>BiyoRaad</h3><p>A Smart Water Management System concept designed to support more organized water-resource monitoring and management through digital technology.</p><div class="work-footer"><div class="tool-tags"><span>Web Development</span><span>Digital Solution</span></div><a href="https://github.com/Aminasacat/BiyoRaad" target="_blank" rel="noopener" aria-label="View BiyoRaad on GitHub"><i class="bi bi-arrow-up-right"></i></a></div></div></article></div>
+            <div class="carousel-item"><article class="work-card"><div class="work-image"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=85" alt="Car on a road"><span>02 / WEB APPLICATION</span></div><div class="work-info"><div class="work-type">RENTAL MANAGEMENT</div><h3>Car Rental System</h3><p>A project exploring a digital vehicle-rental service, including the presentation of vehicles and organization of the rental process.</p><div class="work-footer"><div class="tool-tags"><span>System Design</span><span>Web</span></div><span class="project-label">Practice project</span></div></div></article></div>
+            <div class="carousel-item"><article class="work-card"><div class="work-image"><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1200&q=85" alt="Hotel interior"><span>03 / SYSTEM DESIGN</span></div><div class="work-info"><div class="work-type">HOSPITALITY MANAGEMENT</div><h3>Hotel Management System</h3><p>A system-analysis and design project exploring how digital tools can help organize hotel operations, information and services.</p><div class="work-footer"><div class="tool-tags"><span>Analysis</span><span>UI Design</span></div><span class="project-label">Academic project</span></div></div></article></div>
+            <div class="carousel-item"><article class="work-card"><div class="work-image"><img src="https://images.unsplash.com/photo-1585435557343-3b092031a831?auto=format&fit=crop&w=1200&q=85" alt="Healthcare and medicine"><span>04 / INFORMATION SYSTEM</span></div><div class="work-info"><div class="work-type">MEDICINE INFORMATION</div><h3>Daawo Hubin</h3><p>A project concept focused on helping users access and check useful information about medicines through a digital platform.</p><div class="work-footer"><div class="tool-tags"><span>Information System</span><span>Digital Health</span></div><span class="project-label">Project concept</span></div></div></article></div>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#projectCarousel" data-bs-slide="prev" aria-label="Previous project"><span class="carousel-control-prev-icon"></span></button>
-          <button class="carousel-control-next" type="button" data-bs-target="#projectCarousel" data-bs-slide="next" aria-label="Next project"><span class="carousel-control-next-icon"></span></button>
+          <div class="carousel-indicators project-dots"><button type="button" data-bs-target="#workCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Project 1"></button><button type="button" data-bs-target="#workCarousel" data-bs-slide-to="1" aria-label="Project 2"></button><button type="button" data-bs-target="#workCarousel" data-bs-slide-to="2" aria-label="Project 3"></button><button type="button" data-bs-target="#workCarousel" data-bs-slide-to="3" aria-label="Project 4"></button></div>
         </div>
-        <p class="project-disclaimer mt-3"><i class="bi bi-pencil-square me-2"></i>Project descriptions are introductory summaries. Update each one with your exact role, technologies, screenshots and live/demo link when available.</p>
+        <p class="project-footnote">Project summaries are introductory descriptions. Add your exact contribution, tools, screenshots and demo links before using them as formal project case studies.</p>
       </div>
     </section>
 
-    <section id="experience" class="section-pad">
+    <section id="experience" class="section section-deep">
       <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">WORK & CONTRIBUTION</span><h2>Experience & <span>Volunteering</span></h2><p>Learning through participation, collaboration and service.</p></div>
-        <div class="row g-4">
-          <div class="col-lg-7 reveal"><div class="surface-card h-100 experience-card"><div class="experience-icon"><i class="bi bi-people"></i></div><div><span class="timeline-label">VOLUNTEERING</span><h3 class="h4 mt-2">Volunteer Experience</h3><p>I have volunteer experience and value opportunities to contribute, collaborate with others and develop communication, teamwork and responsibility.</p><p class="mb-0 muted small">Add the organization, role, dates and specific activities here to make this section more detailed and verifiable.</p></div></div></div>
-          <div class="col-lg-5 reveal"><div class="quote-card h-100"><i class="bi bi-quote"></i><p>My ambition is to keep learning, build practical skills and use technology to create solutions that make a positive difference.</p><span>— Amina Sacad Daud</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section id="certifications" class="section-pad section-alt">
-      <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">PROFESSIONAL DEVELOPMENT</span><h2>Certifications & <span>Learning</span></h2><p>A place to showcase verified certificates and relevant training as you earn them.</p></div>
-        <div class="row g-3">
-          <div class="col-md-6 col-lg-4 reveal"><div class="learning-card"><i class="bi bi-patch-check"></i><h3>Certificates</h3><p>Add the exact certificate title, issuing organization and completion date when you have earned it.</p><span class="learning-tag">Ready for your certificates</span></div></div>
-          <div class="col-md-6 col-lg-4 reveal"><div class="learning-card"><i class="bi bi-router"></i><h3>Networking</h3><p>Potential learning path: networking fundamentals, routing and switching, and practical network configuration.</p><span class="learning-tag">Learning interest</span></div></div>
-          <div class="col-md-6 col-lg-4 reveal"><div class="learning-card"><i class="bi bi-shield-lock"></i><h3>Cybersecurity</h3><p>Potential learning path: security fundamentals, safe computing practices and introductory defensive security.</p><span class="learning-tag">Learning interest</span></div></div>
-        </div>
-        <div class="note-panel mt-4 reveal"><i class="bi bi-lightbulb"></i><span><strong>What should go in Certificates?</strong> Only add courses you have actually completed. Include certificate name, provider (for example Cisco Networking Academy, Microsoft or Coursera), date and credential link if available. Do not list a course as a certificate before completing it.</span></div>
-      </div>
-    </section>
-
-    <section class="cta-band">
-      <div class="container reveal"><div class="cta-inner"><div><span class="section-kicker">HAVE AN OPPORTUNITY?</span><h2>Let's build something <span>meaningful.</span></h2><p>I'm open to learning opportunities, collaboration, volunteering and entry-level opportunities in ICT.</p></div><a href="#contact" class="btn btn-info btn-lg rounded-pill px-4">Get in touch <i class="bi bi-arrow-up-right ms-1"></i></a></div></div>
-    </section>
-
-    <section id="contact" class="section-pad">
-      <div class="container">
-        <div class="section-heading reveal"><span class="section-kicker">SAY HELLO</span><h2>Contact <span>Me</span></h2><p>Feel free to connect about projects, learning opportunities or professional collaboration.</p></div>
-        <div class="row g-4">
-          <div class="col-lg-5 reveal">
-            <a class="contact-item" href="mailto:aminasacad777@gmail.com"><span class="contact-icon"><i class="bi bi-envelope"></i></span><span><small>Email</small><strong>aminasacad777@gmail.com</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
-            <a class="contact-item" href="https://www.linkedin.com/in/anuush-sacat-4637b2331/" target="_blank" rel="noopener"><span class="contact-icon"><i class="bi bi-linkedin"></i></span><span><small>LinkedIn</small><strong>Connect professionally</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
-            <a class="contact-item" href="https://github.com/Aminasacat" target="_blank" rel="noopener"><span class="contact-icon"><i class="bi bi-github"></i></span><span><small>GitHub</small><strong>Explore my repositories</strong></span><i class="bi bi-arrow-up-right ms-auto"></i></a>
+        <div class="section-top reveal"><span class="eyebrow">05 / EXPERIENCE & GROWTH</span><span class="section-line"></span></div>
+        <div class="row gy-4">
+          <div class="col-lg-5 reveal"><h2 class="section-title">Growing through<br><span>contribution.</span></h2><p class="section-intro">I value opportunities to learn with others, contribute to a team and develop beyond the classroom.</p></div>
+          <div class="col-lg-7 reveal">
+            <div class="experience-box"><div class="experience-symbol"><i class="bi bi-people"></i></div><div><span class="card-overline">VOLUNTEERING</span><h3>Volunteer Experience</h3><p>I have volunteer experience and value opportunities to contribute, collaborate with others and develop communication, teamwork and responsibility.</p><div class="experience-placeholder"><i class="bi bi-pencil-square"></i> Add the organization, role, dates and specific responsibilities to complete this entry.</div></div></div>
+            <div class="quote-box"><i class="bi bi-quote"></i><p>My goal is to keep learning, strengthen my technical abilities and use technology to create solutions that are useful to people.</p><span>AMINA SACAD DAUD</span></div>
           </div>
-          <div class="col-lg-7 reveal"><div class="surface-card contact-message"><h3 class="h4">A quick message</h3><p class="muted">This button opens your email app with a new message addressed to me.</p><a class="btn btn-info rounded-pill px-4" href="mailto:aminasacad777@gmail.com?subject=Hello%20Amina">Send me an email <i class="bi bi-send ms-1"></i></a></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications" class="section section-light">
+      <div class="container">
+        <div class="section-top reveal"><span class="eyebrow">06 / CONTINUOUS LEARNING</span><span class="section-line"></span></div>
+        <div class="row gy-4 align-items-end mb-4">
+          <div class="col-lg-7 reveal"><h2 class="section-title dark-title">Learning never <span>stops.</span></h2></div>
+          <div class="col-lg-5 reveal"><p class="body-copy mb-0">This section is ready for certificates and training records as you complete them.</p></div>
+        </div>
+        <div class="certificate-empty reveal"><div class="certificate-icon"><i class="bi bi-award"></i></div><div><h3>Certificates & Training</h3><p>No certificates have been added yet. When you complete a course, include its exact title, issuing organization, completion date and credential link.</p><span>READY TO UPDATE</span></div></div>
+        <div class="suggested-learning reveal"><strong>Possible future learning areas</strong><div><span>Cisco Networking Academy</span><span>Cybersecurity fundamentals</span><span>Python development</span><span>Web development</span></div><small>These are suggestions for future study, not certificates currently held.</small></div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container reveal">
+        <div class="contact-panel">
+          <div class="contact-decoration"></div>
+          <span class="eyebrow">LET'S CONNECT</span>
+          <h2>Have an idea or<br>opportunity? <em>Let's talk.</em></h2>
+          <p>I'm open to learning opportunities, collaboration, volunteering and entry-level opportunities in ICT.</p>
+          <a href="mailto:aminasacad777@gmail.com?subject=Hello%20Amina" class="btn-primary-custom">Send me an email <i class="bi bi-arrow-up-right"></i></a>
+          <div class="contact-links"><a href="mailto:aminasacad777@gmail.com"><i class="bi bi-envelope"></i> aminasacad777@gmail.com</a><a href="https://www.linkedin.com/in/anuush-sacat-4637b2331/" target="_blank" rel="noopener"><i class="bi bi-linkedin"></i> LinkedIn</a><a href="https://github.com/Aminasacat" target="_blank" rel="noopener"><i class="bi bi-github"></i> GitHub</a></div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3">
-      <a class="navbar-brand fw-bold" href="#home"><span class="brand-mark">A</span> Amina<span class="brand-dot">.</span></a>
-      <p class="mb-0">© <span id="year"></span> Amina Sacad Daud. Built with purpose and curiosity.</p>
-      <a class="back-top" href="#home">Back to top <i class="bi bi-arrow-up"></i></a>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"><a class="footer-brand" href="#home"><span class="brand-symbol">A</span> AMINA<span class="brand-period">.</span></a><span>© <span id="currentYear"></span> Amina Sacad Daud. Designed with intention.</span><a href="#home" class="to-top">BACK TO TOP <i class="bi bi-arrow-up"></i></a></div></footer>
+
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
 </body>
