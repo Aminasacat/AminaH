@@ -1,48 +1,49 @@
-// Bootstrap scrollspy is initialized after page load.
 document.addEventListener("DOMContentLoaded", () => {
-  const nav = document.querySelector(".navbar");
-  const progress = document.getElementById("scrollProgress");
-  const year = document.getElementById("year");
+  const navbar = document.querySelector(".navbar");
+  const readingLine = document.getElementById("readingLine");
+  const year = document.getElementById("currentYear");
+
   if (year) year.textContent = new Date().getFullYear();
 
-  const updateScroll = () => {
+  const onScroll = () => {
     const y = window.scrollY;
-    nav?.classList.toggle("scrolled", y > 30);
-    const total = document.documentElement.scrollHeight - window.innerHeight;
-    if (progress) progress.style.width = `${total > 0 ? (y / total) * 100 : 0}%`;
+    if (navbar) navbar.classList.toggle("scrolled", y > 24);
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (readingLine) readingLine.style.width = `${max > 0 ? (y / max) * 100 : 0}%`;
   };
-  window.addEventListener("scroll", updateScroll, { passive: true });
-  updateScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
 
-  // Reveal sections as they enter the viewport.
-  const items = document.querySelectorAll(".reveal");
-  if ("IntersectionObserver" in window) {
+  // Animate content into view without hiding it when reduced motion is requested.
+  const revealItems = document.querySelectorAll(".reveal");
+  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches || !("IntersectionObserver" in window)) {
+    revealItems.forEach(el => el.classList.add("is-visible"));
+  } else {
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach(entry => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("visible");
+          entry.target.classList.add("is-visible");
           obs.unobserve(entry.target);
         }
       });
     }, { threshold: 0.12 });
-    items.forEach(item => observer.observe(item));
-  } else {
-    items.forEach(item => item.classList.add("visible"));
+    revealItems.forEach(el => observer.observe(el));
   }
 
-  // Close the mobile menu after choosing a navigation link.
-  document.querySelectorAll("#navLinks .nav-link").forEach(link => {
+  // Close the mobile navigation after selecting a section.
+  document.querySelectorAll("#navMenu .nav-link").forEach(link => {
     link.addEventListener("click", () => {
-      const menu = document.getElementById("navLinks");
-      if (menu?.classList.contains("show")) {
+      const menu = document.getElementById("navMenu");
+      if (menu && menu.classList.contains("show") && window.bootstrap) {
         bootstrap.Collapse.getOrCreateInstance(menu).hide();
       }
     });
   });
 
-  // Start the Bootstrap project carousel.
-  const carousel = document.querySelector("#projectCarousel");
-  if (carousel && window.bootstrap) {
-    bootstrap.Carousel.getOrCreateInstance(carousel, { interval: 6500, ride: "carousel", pause: "hover" });
+  // Bootstrap ScrollSpy updates the active navigation link as the page moves.
+  if (window.bootstrap) {
+    bootstrap.ScrollSpy.getOrCreateInstance(document.body, { target: "#siteNav", offset: 120 });
+    const carousel = document.getElementById("workCarousel");
+    if (carousel) bootstrap.Carousel.getOrCreateInstance(carousel, { interval: 6500, ride: "carousel", pause: "hover" });
   }
 });
